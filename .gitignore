@@ -1,0 +1,56 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter / local notebooks
+.ipynb_checkpoints/
+
+# Editor / local state
+.vscode/
+.cursor/
+.codex/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and runtime leftovers
+*.log
+logs/
+wandb/
+mlruns/
+outputs/
+tmp/
+temp/
+cache/
+caches/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+ckpt/
+
+# Restricted/raw data and large experiment outputs
+data/
+results/
+results_extensive/
+results_extensive_1/
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
+*.gz
+
+# Local inventory / staging notes
+publication_repo_manifest.txt
+missing_repo_level_files.txt
+environment.txt
+environment_1.yml
+
+# Keep publication-facing supplementary content
+!supplementary/
+!supplementary/**

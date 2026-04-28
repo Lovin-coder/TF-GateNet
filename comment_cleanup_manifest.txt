@@ -1,0 +1,194 @@
+Comment cleanup manifest
+
+Scanned Python files: 30
+Modified Python files: 25
+Syntax check: PASS
+
+Modified files:
+
+run_me.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/train/trainer.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/model/model.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/utils/sankey.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/processor/medical_data/prepare_data.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/processor/pathway_protein/pathway_protein.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/processor/protein/ppi.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/model/custom/layer_custom_add.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/model/custom/layer_custom.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/utils/interpret_model_copy.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/model/custom/linearFunction.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/dataset.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/processor/pathways/reactome.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/config/configuration.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/model/custom/builder_utils.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/utils/general.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/utils/metrics.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/processor/pathways/gmt_reader.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: no
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/utils/logger.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: no
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/utils/animator.py
+- removed Chinese comments: yes
+- removed debug/history comments: yes
+- removed commented-out code: no
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/processor/medical_data/download_data.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: no
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/processor/medical_data/split_data.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: no
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/dataload.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: no
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/utils/utils.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+src/data/processor/pathways/gmt_pathway.py
+- removed Chinese comments: none found
+- removed debug/history comments: yes
+- removed commented-out code: yes
+- kept minimal English comments/docstrings: yes
+- py_compile: PASS
+
+Top 10 files by removed lines:
+1. src/train/trainer.py - 185
+2. src/model/model.py - 183
+3. src/utils/sankey.py - 149
+4. src/data/processor/medical_data/prepare_data.py - 63
+5. src/data/processor/pathway_protein/pathway_protein.py - 62
+6. run_me.py - 53
+7. src/data/processor/protein/ppi.py - 44
+8. src/model/custom/layer_custom_add.py - 44
+9. src/model/custom/layer_custom.py - 41
+10. src/utils/interpret_model_copy.py - 40

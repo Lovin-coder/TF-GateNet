@@ -1,0 +1,12 @@
+{
+    "random_seed":2025,
+    "use_gpu":true,
+    "gpu_id":"4",
+    "reproducibility": false,
+    "load_best_config":false,
+    "debug": false,
+    "save_train": true, 
+    "save_res": true,
+    "interpretability": false,
+    "state": "debug"
+}
